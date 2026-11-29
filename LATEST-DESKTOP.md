@@ -1,1 +1,1 @@
-Latest desktop version: 0.10.69
+Latest desktop version: 0.10.70
