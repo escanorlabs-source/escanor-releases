@@ -1,22 +1,22 @@
 Architectures: amd64
-Date: Sun, 29 Nov 2026 06:05:21 +0000
+Date: Sun, 29 Nov 2026 08:15:03 +0000
 Acquire-By-Hash: yes
 Description: Escanor Desktop for Debian, Ubuntu and their relatives
 Label: Escanor
 Origin: Escanor
 MD5Sum:
- 8350173fba9bf983a00ecf8ebbe1dac7             4019 Packages
- 9fff6b8520bac1d610b0c43ea8d52cd6             1070 Packages.gz
- 7713aa5fecd2ed5d8fce73d5f3481453             1120 Packages.xz
+ e1deb9ba5c2ae1ef0ae9ac42899e738f             4019 Packages
+ 35750727ad21c6b2c86020dd04f42620             1075 Packages.gz
+ e25fc60bc454de492fc73fe6ba0100a6             1124 Packages.xz
 SHA1:
- 12ae2b98ae0b08d945b8a965b4a6b2148724ba7a             4019 Packages
- 53021900003f73b4c4a4d0e3c49890e63a584acf             1070 Packages.gz
- 7fbf0154b6a7ce993b6dc583290234976df82311             1120 Packages.xz
+ 404ad40c490f7194e7eb846977534824e617abdb             4019 Packages
+ a1eb10d11c1081ac2c2ffdb56b9dba8676558139             1075 Packages.gz
+ 6664fce3205bc95ec876e7d1dc6fd7aa87b430df             1124 Packages.xz
 SHA256:
- fd295373075dcc500966199bac2c0e7c14d92fff055536b0ba52df48d909ee68             4019 Packages
- 6bbdbf07f09d57e2458ac3296310656854adfc37e8e43caf4881c9e9ce0d30e4             1070 Packages.gz
- 5a56b87bc1710d0ec3ae9550aa02a8fc3698f273e5926356be8b89c8cf7a7cdf             1120 Packages.xz
+ 8613fdf4fbf81b345b6592adeffaaefe07e293aadf5a9082fde32f42071d147c             4019 Packages
+ 827a1cd7e316fafe9527aede2fa8649186a2873660b5aa31d036cafa5f29bb9d             1075 Packages.gz
+ a6380c4e07896f23725b24268578e3ea2bad93d88a5bed99dd54d898e467ed27             1124 Packages.xz
 SHA512:
- 6a61cc6706f9b5e3702c975879fdf601df6bfe81b50c7e3698e79d739d156e92c23e452062b21442d54fc364b30b23bfc380137b5c98b1fe0eddae8ff0a38dcb             4019 Packages
- cf5301d28a3f3cbbd66e8c9d1f1008f74e7370366d1696abb7ccd7a75c3b3b5485068d09691bf87ea5879aeb88aeb3fcfc66d1298549b4bf5e0c1150d8e9ecdf             1070 Packages.gz
- 3e556aa623674ecc65cc39c542764b97303ec1365fb75488c05d18cbf5e0e352427d91bc9b27ab14747ef419ebbd3cd918c0f9910c46234612c6d2d3b1eeb60b             1120 Packages.xz
+ d7ab778eab223a9ccd47566d9e4c80750587081375ee0b9b35ec1961cf6648c6ba57845e87329cedb92aef565815aaa9e3ca8351e656f1b207d75d1de1fc52c6             4019 Packages
+ d6bb33399380dc4760a7731fd8e0f7d4152180915072511fa3aa483cb456614cf582718f5e092035eb0e6b29027ccff73116a867eac960bbe0253088fbd6a887             1075 Packages.gz
+ 74823c5efb96f2af58f3eca552fda5dd40a7ca8cd7274e99dd99707912a261100e5f01a0ffea378901e4045586a91563be2ba8eeea4cbd0317a052b7429b9714             1124 Packages.xz
