@@ -2,40 +2,40 @@
 Hash: SHA512
 
 Architectures: amd64
-Date: Sun, 29 Nov 2026 01:30:22 +0000
+Date: Sun, 29 Nov 2026 06:05:21 +0000
 Acquire-By-Hash: yes
 Description: Escanor Desktop for Debian, Ubuntu and their relatives
 Label: Escanor
 Origin: Escanor
 MD5Sum:
- cf089180cd1adbc10e66ece8154c6da3             4019 Packages
- 0bbbae34f768ed60d8bc86ffad2c0d9c             1074 Packages.gz
- 92ecf82358322ef28e98c717161d69ac             1124 Packages.xz
+ 8350173fba9bf983a00ecf8ebbe1dac7             4019 Packages
+ 9fff6b8520bac1d610b0c43ea8d52cd6             1070 Packages.gz
+ 7713aa5fecd2ed5d8fce73d5f3481453             1120 Packages.xz
 SHA1:
- 70eadd0fbdf88f023b36d3fea6312bee4fdc3e62             4019 Packages
- a8369f6613c33d18b9fb8052f4f748963a5119f6             1074 Packages.gz
- aeaa9bea8fba54dde6cb92e04484dbfdc34f0f68             1124 Packages.xz
+ 12ae2b98ae0b08d945b8a965b4a6b2148724ba7a             4019 Packages
+ 53021900003f73b4c4a4d0e3c49890e63a584acf             1070 Packages.gz
+ 7fbf0154b6a7ce993b6dc583290234976df82311             1120 Packages.xz
 SHA256:
- bc57a09ba87c7c625abb94bc3ad429ff0e212883a0cc2e9b0e877b3f31d0e6fe             4019 Packages
- 1bcddd120377e3f593fbd836f7e1b35916d9fce3698657835597987c3b677a4e             1074 Packages.gz
- 0c7e2c9423b9c249d0871705c829e89ea508d289c3d0e1e06db1420fba1ca6ba             1124 Packages.xz
+ fd295373075dcc500966199bac2c0e7c14d92fff055536b0ba52df48d909ee68             4019 Packages
+ 6bbdbf07f09d57e2458ac3296310656854adfc37e8e43caf4881c9e9ce0d30e4             1070 Packages.gz
+ 5a56b87bc1710d0ec3ae9550aa02a8fc3698f273e5926356be8b89c8cf7a7cdf             1120 Packages.xz
 SHA512:
- 589cb3b28b7dedb2e5c444c4252eec0610a617b442a1bc4dc3733eacdc39a49f925e108d834f95db75c1b5136782b93b20361ee81428b3c7350f887125ea2a51             4019 Packages
- 12bef3314439b793bb2a7a16ebb220347afdf36bdf05f307041af97fd19758d44200ae42447ebb399f8c46a7abafc0aab23b9f9787ce50d7f618b42a2854ed4a             1074 Packages.gz
- e0ec6a9c3f6e7cc68d48fc374cfb996375664a5747fe950feb5d998b7a9d0e369136fab4b8138b30d362d134567559f6c99cdd0f2b8c2e1af4a3d0bbf593f5ed             1124 Packages.xz
+ 6a61cc6706f9b5e3702c975879fdf601df6bfe81b50c7e3698e79d739d156e92c23e452062b21442d54fc364b30b23bfc380137b5c98b1fe0eddae8ff0a38dcb             4019 Packages
+ cf5301d28a3f3cbbd66e8c9d1f1008f74e7370366d1696abb7ccd7a75c3b3b5485068d09691bf87ea5879aeb88aeb3fcfc66d1298549b4bf5e0c1150d8e9ecdf             1070 Packages.gz
+ 3e556aa623674ecc65cc39c542764b97303ec1365fb75488c05d18cbf5e0e352427d91bc9b27ab14747ef419ebbd3cd918c0f9910c46234612c6d2d3b1eeb60b             1120 Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEINEI/dmD+aRsoOVwR2R0hi6uc8AFAmsLgC8ACgkQR2R0hi6u
-c8BeIxAAsTTBBHT4HhgXJgMCWEHV9cDy5rkwjk3j2SgUox+V9T16cFHUR11YY34/
-ecDI7frN+Z3NCnZIf4fSyZHaSlKH3FR8agIuOoet6wNpua+WG4zrtXyXj7RDvhoN
-pl9fynu4SBAtEmf5//ulfnrvQ/1Aq4N9hxeH9w7DXJLcgr0ldraLM9w7KUV78eFh
-KZIQyc5kg/aeA3KFsE1oAgVCE35AIDxXT2SPwY2FKItX24xI7C2DgjtSpzAVwufs
-OiRdeVbqv+8Sodv065K+KtCfOHLzOu/mFIiC6tdeRHMeCpqOj7FMDV5P0KUzMQPw
-Zzy05ygHCGsCxWMls6Oyzuf/0ZKp3yr20P8NCqr3dpqY9iYSGZK1daSSZ69PPLWg
-tia6hmaGmJde2PbLryB21ZctU5m3qM2Vm/bhkW5KwNmVjmReQ191MUP11m6No0rf
-RYNwhHvzmvjYGcjCVUG2RLS5NZOAzDja5O1PPRqL0gptcglE6ysuRHIe5XdBhmUa
-U3GEZXkaXpuTaaObpomX4vtFJO2/TQFNwB+oYJaAuuFGwvqaLe67JuYf55dvloD/
-vQF4BZRuXQPDXod/7h2JSiSfhuF0dsv6BuS/PMumD30I4dwP2CzQHcfcGPg7zSCF
-SYx/8foMf3aGBGA3OH/Ly9W2BsW2l255+L9tP+PHzIE3RVQeNsY=
-=6cSJ
+iQIzBAEBCgAdFiEEINEI/dmD+aRsoOVwR2R0hi6uc8AFAmsLwKEACgkQR2R0hi6u
+c8B2Cw//Sr3B/wbuV8jk1nAeq6LHhXSR6/jl8zSZXWgW3VLZYKc1W8RwMzYNAzqr
+LGMp23IWSmGImSmS7cHyNG23gIlv9OINBMz1cdPvRC1laj5icDlXJZmK7MOUrviM
+4ARivPyoorA3gS/zUvkpTxi+9H5K78qcE41O+imWUVZBBe9SKqhczgklTfxe8+kt
+qexlf8pymCyrxtPm4TcYPsafnLocHt2Yr0CwWJMYpx77QhnfWiNLwQ+rjyCZfM2S
+AReaOi4p5Xq0aeUEHIwck23U575NBV7u3M3my9OykH/YuAJbDxuy1KxiAB2mVusZ
+CapGRvBZd/jQiPsNxznrWYuzQsH37mc1v46cZOmlOgrW3hO5mj7ydHNXWe9bx/1G
+fwSdlZKTEy/PKGIwcZND2TQW+w+6uz3UUPC1Arn1UHLodmOfvoU0h6zAKsSs7UrM
+dg7l0pFwz3NXdIEF+L7YQDap4jCVZa1ZszUu+Kt6e6XU0Z+18xJ//JUI9BsyfG/Q
+XT8oGJl0J5a6bKtx7ms9zBf9MvjshfRiMcZnpKLfEwNXWvVTmmQ325QrOy2ALCCI
+oxMvhW7/WZEvQWPJS4YiSjvi2YMBGeTnNFtQzYRW7XkeOnvE8d+rg97vEVLAaEQM
+VSkcCj72Zw6XSaRdbQmE9kfQNY87Q173DUHVbXXbvfCheY11SEM=
+=EJKF
 -----END PGP SIGNATURE-----
