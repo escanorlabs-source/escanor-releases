@@ -1,29 +1,4 @@
 Package: escanor
-Version: 0.10.68
-Architecture: amd64
-Maintainer: Escanor <escanorlabs@gmail.com>
-Installed-Size: 615697
-Depends: libgtk-3-0 | libgtk-3-0t64, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0 | libatspi2.0-0t64, libuuid1, libsecret-1-0, libgbm1, libasound2 | libasound2t64, libdrm2, libxkbcommon0, libxcomposite1, libxdamage1, libxrandr2, libcups2 | libcups2t64, libpango-1.0-0, libcairo2, libexpat1, libx11-xcb1
-Recommends: libappindicator3-1 | libayatana-appindicator3-1
-Section: devel
-Priority: optional
-Homepage: https://www.escanor.in
-Filename: pool/desktop-v0.10.68/escanor_0.10.68_amd64.deb
-Size: 187995602
-MD5sum: 6dc104b83f56f4e92d015b4199c75940
-SHA1: 4b145db24c4760a4d4527329a2474e3120637fbb
-SHA256: 734da11d92b2b75cbefa0758396f962affd640d5901b2ed078ecaebcd0278a29
-Description: keeps your apps up, with your computer as the server
- Escanor tells you what broke in a build or deploy and why. After you
- approve, it fixes the problem on GitHub, Vercel, Netlify, Render or
- Google Cloud Run, checks the fix and shows you the proof.
- .
- It runs on the AI you already use: your own Claude Code or Codex on
- this computer, or your own AI key. A code editor and terminal are in
- the same window, you can speak instead of typing, and your chats
- follow you between this computer and the Escanor phone app.
-
-Package: escanor
 Version: 0.10.70
 Architecture: amd64
 Maintainer: Escanor <escanorlabs@gmail.com>
@@ -63,6 +38,31 @@ Size: 188088078
 MD5sum: b2dd3749c7bb3a60f2e58cb7586a7740
 SHA1: 112dbc045d6655b1ea75dbe7b7a130922bbc52cc
 SHA256: c66af44155f2cc8ee11fa2e45d73016726e71f554e930fcfac0789ae942feed2
+Description: keeps your apps up, with your computer as the server
+ Escanor tells you what broke in a build or deploy and why. After you
+ approve, it fixes the problem on GitHub, Vercel, Netlify, Render or
+ Google Cloud Run, checks the fix and shows you the proof.
+ .
+ It runs on the AI you already use: your own Claude Code or Codex on
+ this computer, or your own AI key. A code editor and terminal are in
+ the same window, you can speak instead of typing, and your chats
+ follow you between this computer and the Escanor phone app.
+
+Package: escanor
+Version: 0.10.72
+Architecture: amd64
+Maintainer: Escanor <escanorlabs@gmail.com>
+Installed-Size: 617352
+Depends: libgtk-3-0 | libgtk-3-0t64, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0 | libatspi2.0-0t64, libuuid1, libsecret-1-0, libgbm1, libasound2 | libasound2t64, libdrm2, libxkbcommon0, libxcomposite1, libxdamage1, libxrandr2, libcups2 | libcups2t64, libpango-1.0-0, libcairo2, libexpat1, libx11-xcb1
+Recommends: libappindicator3-1 | libayatana-appindicator3-1
+Section: devel
+Priority: optional
+Homepage: https://www.escanor.in
+Filename: pool/desktop-v0.10.72/escanor_0.10.72_amd64.deb
+Size: 188114258
+MD5sum: d7ff6d8064dbc9fb6170abde82eaaa89
+SHA1: e62dbd4683e4ef3209e8895f3a9521ec77f0ceb5
+SHA256: 77aab8c470701508b46f9fcd1991aaff2b12b51ac162ab33a6da137688c41552
 Description: keeps your apps up, with your computer as the server
  Escanor tells you what broke in a build or deploy and why. After you
  approve, it fixes the problem on GitHub, Vercel, Netlify, Render or
