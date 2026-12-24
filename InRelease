@@ -2,40 +2,40 @@
 Hash: SHA512
 
 Architectures: amd64
-Date: Fri, 11 Dec 2026 20:58:35 +0000
+Date: Thu, 24 Dec 2026 08:05:46 +0000
 Acquire-By-Hash: yes
 Description: Escanor Desktop for Debian, Ubuntu and their relatives
 Label: Escanor
 Origin: Escanor
 MD5Sum:
- 862c87f835dcfa5b7e29ea2aadeda4e3             4019 Packages
- 9653cf71a8578833169fcd9f20b6a710             1079 Packages.gz
- 1cbb10d2e979af81838814ea5bff276f             1124 Packages.xz
+ db687c793b67aae8552a3ace20e85d33             4019 Packages
+ 1e624a3377b70d79266bc1dfdba4655f             1079 Packages.gz
+ 047dbbf89a3ce637ed9bc2b657915415             1120 Packages.xz
 SHA1:
- 6977cd491eb7bb6f3ec2197d353a550e87b95e32             4019 Packages
- 2ed8d9e63b3a4f44a65f4f300076946193b971d1             1079 Packages.gz
- 9c35c7adfb0f51209be0e8c2020a219e77ae9a1b             1124 Packages.xz
+ ab29a1877429d86f488432b1cafa10f9566ec62e             4019 Packages
+ 39608ba899f0de0772d2be664207b1fe29587087             1079 Packages.gz
+ b8ab7a3a321758c3d700c79106ca29563ae21efe             1120 Packages.xz
 SHA256:
- 53f656cbfce586410d0d7f0db8a622f3f3eb9658699ed52144c8e8573f772659             4019 Packages
- 7565ea04ab62b9cd87e168e145d0105578478473a1780512333552c302f98cfb             1079 Packages.gz
- b622ac9b0ea40d0f61bf1cf7161db24db065880dd0e0768c52523903d2414d00             1124 Packages.xz
+ b0e2c9b1f63e917d7b78d706e813dc12742fb1c25d7239423ee5f60576e1cc5f             4019 Packages
+ b1ef61ee31f5ffcdb4b031a92a6087835c9cb0ebbcf5c1b08cb67c66c387afe8             1079 Packages.gz
+ 5e65c8b96302cdbbe143896b883b973285e83a20d5274e46c1df662477449457             1120 Packages.xz
 SHA512:
- 4cb8c529a2d830aab4b81e1687be3a0c461fc15ad8cf0577c437d596f5b7425b3949b334c29394eedc802840f563a070409f37b5aa7d583756a008757db9629d             4019 Packages
- 02f3934f65c358a13d7f059295f5a2070a89e467dc6e07aa825cd5a3c79cae2d3fb90f344470f516097d916e12c6f6426b187c9109a2b39f518984a6b29b7b95             1079 Packages.gz
- 03d83dd624979d1511ba9e6087ebbb74d7b3d4896f1e238ade4f63d06b167a56117151839f3c441825c249fdf12bb7610e7bb014c1cb06542210d03bb41e0815             1124 Packages.xz
+ ac13ab63f2fa837593d132589be5cb28e79b37b3360e9973dfb3a343f96aaeef1e87dcd8febfcd7fe910ac3c8c004f3227ff61edcd60160d88c895b914da4a5c             4019 Packages
+ 24badabe1fd1032c4832ef13df4d070a0339d15d4fdeb60dae3f17c6c5de7104b7d8c6030a420c76d45e215765a768317b4e9df91e2a8e6cfe2d012e374f569d             1079 Packages.gz
+ e3897e74c1c1818044356712ddcb9c5baf90312ebf45c559f726e33b32e5f478cfb159613309e59822f80c9ab0e0667ff70cd381c9325c85c96c6ec411d01b31             1120 Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEINEI/dmD+aRsoOVwR2R0hi6uc8AFAmscY/sACgkQR2R0hi6u
-c8DrgQ//aKJGn3AcG9irsBM0gTNT33vZVpQE5UrGNdASlG8JC0tvxqwlzARB+iFD
-lszjDFL/Wx3MA+EZuGSghJiwJtmvoph8nQ+edqVkbgeE+iWzOyGv6Q55KeqwxEmv
-WF2qsRvoNQqMjad82L/khJ6H9FIZRasQR3A2jE29exck1vvWV1pa39COOBs7xs7x
-Po7SGuP45b9bj4wB05WelsClfAl+/UWpuaNecRRAiaEn9+1QRarJMUviGIrCd+5v
-TJjpu/GpTEfuwk1YeIk/cjQXE/eHXWkwlbaBbeEm7Ig4EfpBaiSKNlUNJzqiw+XF
-PXFWgs/XVrHRNSk+m5hx2eez+dDrgyRSIiNB/REHR0B+D87DpI3njPCZKQEzkh2d
-yi3cSvMOMSilLO4UFEp4ie6SPhEU/jbOMcVlMWoc3xE+dGrxPduAmKCUnIwQ4xlo
-dBjo58SOlzcrZg9ZGH2BYMRi6yoZapOWWe6Ze2R/FXOvLnPrDZ5QkVBgYoNVJ0rX
-1rukif+NoJIv+KSibmHUGB4iktpx1YVPIsbAvB8rWocY48SKB2xrlPSGx4gN19U5
-JN6RpPe9v/qOj1zXKKQb08GKOuMMzEOD0sQQXzusnz2cvAm2VIOt2Bi1YdTQG+N/
-soEV1PVSYAj9SU41P+O6N2j5DHlBTBHxpKZcAufPSk6tsmrMFrw=
-=0fBI
+iQIzBAEBCgAdFiEEINEI/dmD+aRsoOVwR2R0hi6uc8AFAmss0loACgkQR2R0hi6u
+c8CA9A/9Eg4S6uSNFzkdj+DvlKXWuux/m0HlKbdAVsv49j2ifD1+Xz98UWpyuau6
+Y0zDcy0P73ZNtIKu/N70BavZYFuVEY+DDXWwAnzIU/tj0MIEsCyfeN8Y3Cs1InZ4
+TeB9Ysti5OhSkXt0X/bfIjK2KtiqSumurSrDbwLD3952M7uwK1SQxaOkRxEc8FAU
+8LB1T/vjD2KoDFUmwpfFLqj0X5IUgnenwuh/aCg7W/OcEMYi+4EeqybLiRmM/8EG
+vRm1Juj3fw+2oARl2GHYG9wACW2z/JBSY1O1uXGAsmlaL7AwDf1YaL1yDvK3SlhZ
+UIoM4/a6iF/ed6qj8V2kzk646PqZWWLH4SF0fly8dk5vU9E8SV+ANIGw76ULn8c1
+pL7eb3o/roE1bs2i9IApQ2bSS9RUbkhEjzlRRvXx65YLR36iTAYySPCYl7MsUC+M
+w9oOxXcXJkHgBaC4c5TVp+zZEd0391fgFqYgAXWDaa1tm/Asv27YKjM+2gjKl/qI
+VsEk2OC4K0l5hESGCz7/7KCBQvbo2k1JoxJZ9mQ62d0qXq5syk3eARF5dtdMagFt
+BrxjPiSkunHDDTiK1dA6QDaKdCRU64bqQWdeCb+8Epuul/Vy8OvLYe1xWUTHFInH
+39ACCNYvi72zympal8Sefuds11+6c86HY5/lzyR91BceTEmpFPI=
+=DX7T
 -----END PGP SIGNATURE-----
